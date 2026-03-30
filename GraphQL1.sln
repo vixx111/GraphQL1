@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35828.75 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GraphQL1", "GraphQL1\GraphQL1.csproj", "{B741FA8F-A578-45F0-B1CA-FDA2E7A55078}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GraphQLClient1", "GraphQLClient1\GraphQLClient1\GraphQLClient1.csproj", "{95E5FE3F-615C-4B66-AF39-EA2B2D8BD961}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B741FA8F-A578-45F0-B1CA-FDA2E7A55078}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B741FA8F-A578-45F0-B1CA-FDA2E7A55078}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B741FA8F-A578-45F0-B1CA-FDA2E7A55078}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B741FA8F-A578-45F0-B1CA-FDA2E7A55078}.Release|Any CPU.Build.0 = Release|Any CPU
+		{95E5FE3F-615C-4B66-AF39-EA2B2D8BD961}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{95E5FE3F-615C-4B66-AF39-EA2B2D8BD961}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{95E5FE3F-615C-4B66-AF39-EA2B2D8BD961}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{95E5FE3F-615C-4B66-AF39-EA2B2D8BD961}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {74CD344E-E768-46D7-965E-801C0ADA20E9}
+	EndGlobalSection
+EndGlobal
